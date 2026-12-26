@@ -6,6 +6,14 @@
       "dependsOn": ["^build"],
       "outputs": ["dist/**", ".output/**", ".wxt/**"]
     },
+    "build:chrome": {
+      "dependsOn": ["^build"],
+      "outputs": [".output/chrome-mv3/**"]
+    },
+    "build:firefox": {
+      "dependsOn": ["^build"],
+      "outputs": [".output/firefox-mv3/**"]
+    },
     "dev": {
       "cache": false,
       "persistent": true
