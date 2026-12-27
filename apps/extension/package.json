@@ -19,5 +19,8 @@
   "devDependencies": {
     "typescript": "^7.1.2",
     "wxt": "^0.21.5"
+  },
+  "dependencies": {
+    "lindera-wasm-web-ipadic": "^2.0.0"
   }
 }

@@ -190,6 +190,10 @@ importers:
         version: 2.11.17
 
   apps/extension:
+    dependencies:
+      lindera-wasm-web-ipadic:
+        specifier: ^2.0.0
+        version: 2.0.0
     devDependencies:
       typescript:
         specifier: ^7.1.2
@@ -818,6 +822,9 @@ packages:
   lightningcss@1.33.0:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
+
+  lindera-wasm-web-ipadic@2.0.0:
+    resolution: {integrity: sha512-eQq1CiCanl80812BKFUy0d0vKzEaG0kp/VvzQRO5MQPk94n9jlejWWehVe+COFijxdnD89cpR7dT3gV4uGztng==}
 
   linkedom@0.18.15:
     resolution: {integrity: sha512-o0w7eD/SvoCao+pUi6dzocCLuMR11g4Tv/et0W2OUzwWmUcewntSzyl+Ua/K+0yKym0Y/Mav3nFAaI5Av5jvZg==}
@@ -1536,6 +1543,8 @@ snapshots:
       lightningcss-linux-x64-musl: 1.33.0
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
+
+  lindera-wasm-web-ipadic@2.0.0: {}
 
   linkedom@0.18.15:
     dependencies:
