@@ -191,6 +191,12 @@ importers:
 
   apps/extension:
     dependencies:
+      fflate:
+        specifier: ^0.8.4
+        version: 0.8.4
+      idb:
+        specifier: ^8.0.4
+        version: 8.0.4
       lindera-wasm-web-ipadic:
         specifier: ^2.0.0
         version: 2.0.0
@@ -698,6 +704,9 @@ packages:
       picomatch:
         optional: true
 
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
+
   filesize@11.0.40:
     resolution: {integrity: sha512-3HLUCv/4+4dyqRWhL96lIVFN8sv5oONAz0RpCiRxQnc4TAtSe/gPaASuTmOwP7KIut7v26frdo2rqip7lD0tfQ==}
     engines: {node: '>= 10.8.0'}
@@ -723,6 +732,9 @@ packages:
 
   htmlparser2@10.1.0:
     resolution: {integrity: sha512-VTZkM9GWRAtEpveh7MSF6SjjrpNVNNVJfFup7xTY3UpFtm67foy9HDVXneLtFVt4pMz5kZtgNcvCniNFb1hlEQ==}
+
+  idb@8.0.4:
+    resolution: {integrity: sha512-jd0ITCrN+Zah4J7R/Z2jnR3W7A4BXDAjmo62MwWuSjxCiueUAf7X5rbodEdidWzeknwXHmLpdZkoiiCppNi30Q==}
 
   is-docker@2.2.1:
     resolution: {integrity: sha512-F+i2BKsFrH66iaUFc0woD8sLy8getkwTwtOBjvs56Cx4CgJDeKQeqfz8wAYiSb8JOprWhHH5p77PbmYCvvUuXQ==}
@@ -1461,6 +1473,8 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
+  fflate@0.8.4: {}
+
   filesize@11.0.40: {}
 
   fsevents@2.3.3:
@@ -1480,6 +1494,8 @@ snapshots:
       domhandler: 5.0.3
       domutils: 3.2.2
       entities: 7.0.1
+
+  idb@8.0.4: {}
 
   is-docker@2.2.1: {}
 

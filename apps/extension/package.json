@@ -21,6 +21,8 @@
     "wxt": "^0.21.5"
   },
   "dependencies": {
+    "fflate": "^0.8.4",
+    "idb": "^8.0.4",
     "lindera-wasm-web-ipadic": "^2.0.0"
   }
 }

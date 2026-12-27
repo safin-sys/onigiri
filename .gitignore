@@ -7,6 +7,9 @@ dist/
 .wxt/
 coverage/
 
+# Local dictionary archives
+apps/extension/public/*.zip
+
 # Turborepo
 .turbo/
 
