@@ -13,11 +13,16 @@
     "build:chrome": "wxt build -b chrome",
     "build:firefox": "wxt build -b firefox",
     "typecheck": "wxt prepare && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "clean": "rm -rf .output .wxt dist",
     "postinstall": "wxt prepare"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
     "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
     "wxt": "^0.21.5"
   },
   "dependencies": {

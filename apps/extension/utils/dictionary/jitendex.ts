@@ -262,7 +262,7 @@ export async function tokenizeAndLookup(text: string): Promise<TokenWithDefiniti
       continue;
     }
 
-    if (current.partOfSpeech === '記号') {
+    if (current.partOfSpeech === '記号' || current.partOfSpeech === '助動詞') {
       const entries = await lookupToken(current);
       const glosses = entries.flatMap((entry) => extractPlainDefinitions(entry.definitions));
       results.push({ token: current, entries, glosses });
@@ -273,7 +273,12 @@ export async function tokenizeAndLookup(text: string): Promise<TokenWithDefiniti
     let maxLen = 1;
     while (maxLen < MAX_COMPOUND_TOKENS && i + maxLen < tokens.length) {
       const nextToken = tokens[i + maxLen];
-      if (!nextToken || !nextToken.surface.trim() || nextToken.partOfSpeech === '記号') {
+      if (
+        !nextToken ||
+        !nextToken.surface.trim() ||
+        nextToken.partOfSpeech === '記号' ||
+        nextToken.partOfSpeech === '助動詞'
+      ) {
         break;
       }
       maxLen += 1;
